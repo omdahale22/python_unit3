@@ -1,5 +1,5 @@
 # Functional Design Document - Student Record Management System (v3)
-Sanjivani University | Vaibhav Nanor
+Sanjivani University | OM DAHALE
 
 ## Modules
 * `add_student`, `search_student`, `update_student`, `delete_student`: CRUD operations keyed by PRN.
